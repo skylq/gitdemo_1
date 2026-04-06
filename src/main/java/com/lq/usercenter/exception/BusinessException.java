@@ -3,7 +3,7 @@ package com.lq.usercenter.exception;
 import com.lq.usercenter.common.ErrorCode;
 
 /**
- * 自定义异常类
+ * 自定义的异常类
  * author lq
  */
 public class BusinessException extends  RuntimeException{
